@@ -1,0 +1,83 @@
+<section class="login-page">
+<div class="login-card">
+
+    <div class="auth-tabs">
+        <a href="login.php" class="auth-tab">Log In</a>
+        <a href="signup.php" class="auth-tab active">Sign Up</a>
+    </div>
+
+    <h1>Create your account</h1>
+
+    <p class="login-description">
+        Set PayBloom up in a minute and start tracking
+        employees, attendance, and payroll today.
+    </p>
+
+    {{#ERROR}}
+    <p class="form-error">{{ERROR_TEXT}}</p>
+    {{/ERROR}}
+
+    <form method="post" action="signup.php" novalidate>
+
+        <div class="login-form-group">
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                value="{{NAME_VALUE}}"
+                required>
+        </div>
+
+        <div class="login-form-group">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                value="{{EMAIL_VALUE}}"
+                required>
+        </div>
+
+        <div class="login-form-group">
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="At least 6 characters"
+                autocomplete="new-password"
+                minlength="6"
+                required>
+        </div>
+
+        <div class="login-form-group">
+            <label for="confirm">Confirm Password</label>
+            <input
+                type="password"
+                id="confirm"
+                name="confirm"
+                placeholder="Re-enter your password"
+                autocomplete="new-password"
+                minlength="6"
+                required>
+        </div>
+
+        <button type="submit" class="login-submit">
+            Create Account
+        </button>
+
+    </form>
+
+    <p class="auth-switch">Already have an account? <a href="login.php">Log in</a></p>
+
+    <a href="index.php" class="login-back">
+        ← Back to Home
+    </a>
+
+</div>
+</section>

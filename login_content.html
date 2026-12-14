@@ -1,0 +1,62 @@
+<section class="login-page">
+<div class="login-card">
+
+    <div class="auth-tabs">
+        <a href="login.php" class="auth-tab active">Log In</a>
+        <a href="signup.php" class="auth-tab">Sign Up</a>
+    </div>
+
+    <h1>Welcome back!</h1>
+
+    <p class="login-description">
+        Log in to your PayBloom account and manage your
+        employees, attendance, and payroll.
+    </p>
+
+    {{#ERROR}}
+    <p class="form-error">{{ERROR_TEXT}}</p>
+    {{/ERROR}}
+
+    <form method="post" action="login.php" novalidate>
+
+        <div class="login-form-group">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                value="{{EMAIL_VALUE}}"
+                required>
+        </div>
+
+        <div class="login-form-group">
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required>
+        </div>
+
+        <a href="forgot-password.php" class="forgot-password">
+            Forgot password?
+        </a>
+
+        <button type="submit" class="login-submit">
+            Log In
+        </button>
+
+    </form>
+
+    <p class="auth-switch">New here? <a href="signup.php">Create an account</a></p>
+
+    <a href="index.php" class="login-back">
+        ← Back to Home
+    </a>
+
+</div>
+</section>

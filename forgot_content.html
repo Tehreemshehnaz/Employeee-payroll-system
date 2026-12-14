@@ -1,0 +1,31 @@
+<section class="login-page">
+<div class="login-card">
+
+    <h1>Reset your password</h1>
+
+    <p class="login-description">
+        Enter the email address on your account and we'll send
+        you a link to reset your password.
+    </p>
+
+    {{#SENT}}
+    <p class="demo-hint">If an account exists for that email, a reset link has been sent.</p>
+    {{/SENT}}
+
+    <form method="post" action="forgot-password.php" novalidate>
+        <div class="login-form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" autocomplete="email" required>
+        </div>
+
+        <button type="submit" class="login-submit">
+            Send Reset Link
+        </button>
+    </form>
+
+    <a href="login.php" class="login-back">
+        ← Back to Log In
+    </a>
+
+</div>
+</section>
